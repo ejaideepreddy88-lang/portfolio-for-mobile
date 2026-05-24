@@ -1,0 +1,15 @@
+# robots.txt — Jaideep Reddy Portfolio
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Disallow admin / private directories
+Disallow: /admin/
+Disallow: /private/
+
+# Crawl delay
+Crawl-delay: 10
+
+# Sitemap location
+Sitemap: https://jaideepreddy.github.io/portfolio/sitemap.xml

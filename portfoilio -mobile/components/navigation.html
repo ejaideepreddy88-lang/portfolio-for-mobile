@@ -1,0 +1,22 @@
+<!-- components/navigation.html
+     Reference snippet for the primary nav.
+     Copy into each page and set aria-current="page" on the active link.
+-->
+<nav id="primary-navigation"
+     class="primary-nav"
+     aria-label="Primary navigation">
+
+  <!--
+    aria-current="page" marks the active page for screen readers.
+    Update it on each page:
+      index.html    → Home link
+      about.html    → About link
+      projects.html → Projects link
+      contact.html  → Contact link
+  -->
+
+  <a href="index.html"    class="nav-link">Home</a>
+  <a href="about.html"    class="nav-link">About</a>
+  <a href="projects.html" class="nav-link">Projects</a>
+  <a href="contact.html"  class="nav-link">Contact</a>
+</nav>

@@ -1,0 +1,50 @@
+<!-- components/header.html
+     Copy this <header> block into each page, updating aria-current="page"
+     on the matching nav link.
+-->
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <!-- Brand -->
+      <a href="index.html" class="site-brand" aria-label="Jaideep Reddy — Home">
+        <span class="brand-name" aria-hidden="true">Jaideep Reddy</span>
+        <span class="brand-role" aria-hidden="true">Full-Stack Developer</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button
+        class="menu-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+        type="button"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+             aria-hidden="true" focusable="false">
+          <rect x="2" y="5"  width="16" height="1.5" rx="1" fill="currentColor"/>
+          <rect x="2" y="9.25" width="16" height="1.5" rx="1" fill="currentColor"/>
+          <rect x="2" y="13.5" width="16" height="1.5" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <!-- Primary Nav -->
+      <nav
+        id="primary-navigation"
+        class="primary-nav"
+        aria-label="Primary navigation"
+        aria-hidden="false"
+      >
+        <!-- Update aria-current="page" on the active page -->
+        <a href="index.html"    class="nav-link" aria-current="page">Home</a>
+        <a href="about.html"    class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html"  class="nav-link">Contact</a>
+      </nav>
+
+    </div>
+  </div>
+</header>
